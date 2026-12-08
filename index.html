@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>WhatsApp Wrapped 2026</title>
+<meta name="claude:search" content="Story ala Spotify Wrapped untuk chat WhatsApp berdua, 10 slide yang ganti kalau di-tap. Isinya statistik pesan, jam tersibuk, kata dan emoji favorit, rekor lama balas, dan siapa yang lebih bucin. Tampilan penuh warna untuk HP.">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%;background:#111;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:#fff;overflow:hidden;-webkit-tap-highlight-color:transparent;user-select:none}
+#app{position:relative;height:100%;max-width:480px;margin:0 auto;overflow:hidden}
+.bars{position:absolute;top:10px;left:10px;right:10px;display:flex;gap:4px;z-index:5}
+.bars i{flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,.3);overflow:hidden}
+.bars i b{display:block;height:100%;width:0;background:#fff}
+.bars i.on b{width:100%}
+.s{position:absolute;inset:0;padding:56px 26px 40px;display:none;flex-direction:column;justify-content:center;gap:14px}
+.s.act{display:flex;animation:in .45s ease}
+@keyframes in{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.k{font-size:14px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;opacity:.85}
+.big{font-size:76px;font-weight:900;line-height:1;letter-spacing:-.03em}
+.h{font-size:34px;font-weight:900;line-height:1.1}
+.p{font-size:18px;line-height:1.4;opacity:.95}
+.e{font-size:64px}
+.row{display:flex;gap:12px}
+.card{flex:1;background:rgba(0,0,0,.22);border-radius:20px;padding:16px}
+.card .n{font-size:38px;font-weight:900;line-height:1.1}
+.card .l{font-size:13px;opacity:.85;margin-top:4px}
+.bar{height:16px;border-radius:8px;background:rgba(0,0,0,.25);overflow:hidden;display:flex}
+.bar span{display:block;height:100%}
+.chart{display:flex;align-items:flex-end;gap:3px;height:150px;margin:6px 0}
+.chart div{flex:1;background:rgba(255,255,255,.45);border-radius:3px 3px 0 0;min-height:3px}
+.chart div.pk{background:#fff}
+.ax{display:flex;justify-content:space-between;font-size:12px;opacity:.8}
+.tag{display:inline-block;background:#fff;color:#111;border-radius:99px;padding:6px 14px;font-weight:800;font-size:15px;margin:3px 4px 3px 0}
+.sc{display:flex;justify-content:space-between;align-items:center;background:rgba(0,0,0,.22);border-radius:14px;padding:10px 14px;font-size:15px}
+.sc b{font-size:15px}
+.hint{position:absolute;bottom:18px;left:0;right:0;text-align:center;font-size:12px;opacity:.7;z-index:5}
+.z{position:absolute;top:0;bottom:0;z-index:4}
+.zl{left:0;width:30%}.zr{right:0;width:70%}
+.w{font-size:44px;font-weight:900;line-height:1.05}
+.pop{animation:pop 1.2s ease infinite alternate}
+@keyframes pop{to{transform:scale(1.15) rotate(6deg)}}
+</style></head><body>
+<div id="app">
+<div class="bars" id="bars"></div>
+
+<section class="s" style="background:linear-gradient(160deg,#25d366,#0b7a4b)">
+<div class="e pop">💬</div>
+<div class="k">Gerrald &amp; Salsaa</div>
+<div class="h" style="font-size:46px">WhatsApp<br>Wrapped<br>2026</div>
+<p class="p">Maret sampai Desember, 162 hari ngobrol. Isi chat aman, di sini cuma angka, kata, dan emoji. Tap buat lanjut 👉</p>
+</section>
+
+<section class="s" style="background:linear-gradient(160deg,#7c3aed,#db2777)">
+<div class="k">Total pesan</div>
+<div class="big" id="tot">6.930</div>
+<p class="p">pesan bolak-balik. Rata-rata <b>±43 pesan</b> tiap hari kalian ngobrol. Jempol kalian kerja lembur 🫡</p>
+<div class="bar"><span style="width:51.8%;background:#fde047"></span><span style="width:48.2%;background:#67e8f9"></span></div>
+<div class="row"><div class="card"><div class="n">3.588</div><div class="l">🟡 Salsaa (51,8%)</div></div><div class="card"><div class="n">3.342</div><div class="l">🔵 Gerrald (48,2%)</div></div></div>
+<p class="p">Juara ngetik: <b>Salsaa</b>, kepaut 246 pesan. Gerrald kurang rajin, tapi masih bisa dikejar 😏</p>
+</section>
+
+<section class="s" style="background:linear-gradient(160deg,#f97316,#e11d48)">
+<div class="k">Siapa yang chat duluan</div>
+<div class="e">🚀</div>
+<div class="h">Gerrald yang buka obrolan lebih sering!</div>
+<div class="row"><div class="card"><div class="n">84</div><div class="l">hari Gerrald yang mulai duluan</div></div><div class="card"><div class="n">78</div><div class="l">hari Salsaa yang mulai duluan</div></div></div>
+<p class="p">Selisih tipis banget, cuma 6 hari. Jadi gengsi kalian sama-sama kecil 🤝</p>
+</section>
+
+<section class="s" style="background:linear-gradient(160deg,#0ea5e9,#312e81)">
+<div class="k">Jam paling rame</div>
+<div class="big">21.00</div>
+<p class="p">Jam 9 malam adalah prime time: <b>552 pesan</b>. Disusul jam 23.00 (526) dan 22.00 (496).</p>
+<div class="chart" id="chart"></div>
+<div class="ax"><span>00</span><span>06</span><span>12</span><span>18</span><span>23</span></div>
+<p class="p">Kalian ini makhluk malam 🦉 Jam favorit sama persis buat berdua.</p>
+</section>
+
+<section class="s" style="background:linear-gradient(160deg,#1e1b4b,#581c87)">
+<div class="k">Chat paling malem</div>
+<div class="e">🌙</div>
+<div class="big" style="font-size:64px">05.59</div>
+<p class="p">Pesan terlarut kalian sama-sama masuk jam <b>05.59 pagi</b>. Gerrald 26 April, Salsaa 4 Desember. Itu bukan malam lagi, itu subuh 😭</p>
+<div class="row"><div class="card"><div class="n">457</div><div class="l">pesan Gerrald di jam 00–06</div></div><div class="card"><div class="n">408</div><div class="l">pesan Salsaa di jam 00–06</div></div></div>
+<p class="p">Total 865 pesan pas orang normal tidur.</p>
+</section>
+
+<section class="s" style="background:linear-gradient(160deg,#fbbf24,#ea580c)">
+<div class="k">Kata &amp; emoji favorit</div>
+<div class="card"><div class="l">Gerrald</div><div class="w">"kok"</div><div class="l">84x. Lainnya: baru, uda, bobo, bangun, sayang</div><div style="font-size:34px;margin-top:6px">😭 😋 😓</div></div>
+<div class="card"><div class="l">Salsaa</div><div class="w">"akuu"</div><div class="l">185x. Lainnya: mas, iyaa, maaf, hehe, bobo</div><div style="font-size:34px;margin-top:6px">😭 😃 ☹️</div></div>
+<p class="p">Emoji #1 sama: 😭 (Salsaa 125x, Gerrald 105x). Kalian nangis bareng tapi ketawa juga.</p>
+</section>
+
+<section class="s" style="background:linear-gradient(160deg,#10b981,#0e7490)">
+<div class="k">Bonus: stiker &amp; ketawa</div>
+<div class="e">🎭</div>
+<div class="h">Salsaa raja stiker, Gerrald raja ngakak</div>
+<div class="row"><div class="card"><div class="n">611</div><div class="l">stiker Salsaa</div></div><div class="card"><div class="n">142</div><div class="l">stiker Gerrald</div></div></div>
+<div class="row"><div class="card"><div class="n">410</div><div class="l">"wkwk/hehe" Gerrald</div></div><div class="card"><div class="n">76</div><div class="l">"wkwk/hehe" Salsaa</div></div></div>
+<p class="p">Salsaa ekspresif lewat gambar, Gerrald lewat ketawa 😂</p>
+</section>
+
+<section class="s" style="background:linear-gradient(160deg,#dc2626,#7f1d1d)">
+<div class="k">Rekor paling lama ga dibales</div>
+<div class="e">🦗</div>
+<div class="row"><div class="card"><div class="n">10 hari</div><div class="l">Gerrald baru bales Salsaa<br>13 → 23 September</div></div><div class="card"><div class="n">4 hari</div><div class="l">Salsaa baru bales Gerrald<br>12 → 17 Juni</div></div></div>
+<p class="p">Rekor ada di Gerrald, hampir 253 jam. Tapi tenang, biasanya balasan datang <b>±1 menit</b> aja dari kedua sisi ⚡</p>
+</section>
+
+<section class="s" style="background:linear-gradient(160deg,#ec4899,#8b5cf6)">
+<div class="k">Momen terbaik kalian</div>
+<div class="e">🔥</div>
+<div class="h">November paling heboh</div>
+<div class="row"><div class="card"><div class="n">2.227</div><div class="l">pesan di November</div></div><div class="card"><div class="n">186</div><div class="l">panggilan WhatsApp</div></div></div>
+<div class="row"><div class="card"><div class="n">38</div><div class="l">hari berturut-turut chat tanpa putus</div></div><div class="card"><div class="n">337</div><div class="l">pesan di hari tersibuk (30 Maret)</div></div></div>
+</section>
+
+<section class="s" style="background:linear-gradient(160deg,#f43f5e,#be123c)">
+<div class="k">Siapa yang lebih bucin?</div>
+<div class="e pop">🥰</div>
+<div class="h" style="font-size:38px">Hasilnya: SALSAA!</div>
+<div class="sc"><span>Pesan terbanyak</span><b>Salsaa 3.588</b></div>
+<div class="sc"><span>Pertanyaan "?" terbanyak</span><b>Salsaa 288 vs 193</b></div>
+<div class="sc"><span>Stiker terbanyak</span><b>Salsaa 611 vs 142</b></div>
+<div class="sc"><span>Chat duluan</span><b>Gerrald 84 vs 78</b></div>
+<div class="sc"><span>Sayang/kangen/cinta</span><b>Gerrald 52 vs 48</b></div>
+<p class="p">Skor 3–2. Salsaa menang karena lebih banyak nanya dan ngirim stiker, tapi Gerrald ga jauh. Kalian sama-sama bucin 💕</p>
+</section>
+
+<div class="z zl" id="zl"></div><div class="z zr" id="zr"></div>
+<div class="hint">tap kanan = lanjut · tap kiri = balik</div>
+</div>
+<script>
+var S=document.querySelectorAll('.s'),B=document.getElementById('bars'),i=0;
+S.forEach(function(){B.appendChild(document.createElement('i')).appendChild(document.createElement('b'))});
+var H=[378,141,65,117,66,98,146,154,172,328,259,271,360,219,282,326,342,284,438,485,425,552,496,526],mx=552,c=document.getElementById('chart');
+H.forEach(function(v){var d=document.createElement('div');d.style.height=(v/mx*100)+'%';if(v==mx)d.className='pk';c.appendChild(d)});
+function go(n){if(n<0||n>=S.length)return;i=n;S.forEach(function(s,k){s.classList.toggle('act',k==i)});
+B.querySelectorAll('i').forEach(function(b,k){b.classList.toggle('on',k<=i)})}
+document.getElementById('zr').onclick=function(){go(i+1)};
+document.getElementById('zl').onclick=function(){go(i-1)};
+document.onkeydown=function(e){if(e.key=='ArrowRight')go(i+1);if(e.key=='ArrowLeft')go(i-1)};
+go(0);
+</script></body></html>
